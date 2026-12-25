@@ -10,7 +10,7 @@ import { strokeName } from '../graph/stroke-names.js';
 
 /**
  * The two Nihongoism MCP Apps. Their markup is built from ui/ at build time and served as-is: presentation
- * structure is deterministic, never written by a model per conversation (ADR-024 B6).
+ * structure is deterministic.
  */
 const STROKE_PLAYER_URI = 'ui://nihongoism/stroke-player.html';
 const COMPASS_URI = 'ui://nihongoism/compass.html';

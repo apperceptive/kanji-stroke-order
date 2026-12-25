@@ -157,7 +157,7 @@ function finish(): void {
   if (missed[0]) suggestions.unshift({ label: `Look-alikes of ${missed[0].target}`, utterance: `Show me the look-alikes of ${missed[0].target}` });
   wireSuggestions(app, $('says'), suggestions, (t) => ($('note').textContent = t));
   // Server round trips as the panel saw them: no model turn happens between questions.
-  $('note').textContent = `${callMs.length} server calls, median ${Math.round(median(callMs))} ms each, no model involved.`;
+  $('note').textContent = `${callMs.length} server calls, median ${Math.round(median(callMs))} ms each.`;
   tellModel(
     app,
     `Drill on ${payload.hub.c} finished: ${right} of ${results.length} right. ` +
