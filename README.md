@@ -62,7 +62,7 @@ Add to `claude_desktop_config.json`:
 
 ## Nihongoism MCP Apps (prototype)
 
-Two interactive apps, served over the same `/mcp` endpoint, for judging whether the experience is engaging in a real host. They record nothing and call no model.
+Two interactive apps, served over the same `/mcp` endpoint, for judging whether the experience is engaging in a real host. They record nothing.
 
 | Tool | App | What the learner can do |
 |------|-----|-------------------------|

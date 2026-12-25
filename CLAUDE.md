@@ -8,7 +8,7 @@ Hosted MCP server under `apperceptive/kanji-stroke-order`. Returns KanjiVG SVG s
 
 **Does not (`get_stroke_order`):** Animate, color, parse, or render anything. The harness does that from the SVG data and the tool description.
 
-**Also serves (prototype, branch `nihongoism-apps-prototype`):** two MCP Apps, a stroke player (`draw_kanji`) and a kanji compass (`open_compass`), plus a relation graph built from KanjiVG. Their markup is built from `ui/` at build time and served as-is, never written by a model (ADR-024 B6). The runtime calls no model. See README § Nihongoism MCP Apps.
+**Also serves (prototype, branch `nihongoism-apps-prototype`):** two MCP Apps, a stroke player (`draw_kanji`) and a kanji compass (`open_compass`), plus a relation graph built from KanjiVG. Their markup is built from `ui/` at build time and served as-is. See README § Nihongoism MCP Apps.
 
 ## Firestore
 
